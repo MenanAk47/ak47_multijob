@@ -10,7 +10,6 @@ High-performance, modern MultiJob Career & Employment Management system for Five
 <p align="center">
   <img width="320" alt="multijob 1" src="https://github.com/user-attachments/assets/4e87cb16-e19d-449f-81b9-59de62d80c2a" />
   <img width="320" alt="multijob 2" src="https://github.com/user-attachments/assets/14efa08c-2131-4b27-98db-f69433a1e129" />
-  <img width="320" alt="multijob 3" src="https://github.com/user-attachments/assets/95ae6e3e-3ad5-49ca-813b-1d3a9fe52308" />
 </p>
 <img width="1920" height="1080" alt="multijob 4" src="https://github.com/user-attachments/assets/a5f45ba6-65f3-4f3f-8693-fead0bb70243" />
 
