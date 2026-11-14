@@ -47,8 +47,7 @@ ensure oxmysql
 ensure ak47_lib
 ensure ak47_multijob
 ```
-*<img width="397" height="675" alt="multijob 3" src="https://github.com/user-attachments/assets/a1f223c3-863b-48c3-a9be-a24d45f3d99b" />
-Note: Database tables are automatically provisioned on startup.*
+*Note: Database tables are automatically provisioned on startup.*
 
 ---
 
