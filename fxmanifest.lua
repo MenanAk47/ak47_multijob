@@ -1,7 +1,7 @@
 fx_version 'cerulean'
 game 'gta5'
 description 'AK47 MultiJob Management System'
-version '1.0.0'
+version '1.0.1'
 author 'MenanAk47'
 lua54 'yes'
 

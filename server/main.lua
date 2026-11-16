@@ -459,3 +459,19 @@ exports('RemoveJob', function(source, jobName)
     end
     return true
 end)
+
+exports('RemoveJobOffline', function(identifier, jobName)
+    if not identifier or not jobName then return false end
+    local onlineSrc = Lib47.GetSourceFromIdentifier and Lib47.GetSourceFromIdentifier(identifier)
+    if onlineSrc and onlineSrc > 0 then
+        local currentJob = Lib47.GetJob(onlineSrc)
+        local wasActive = (currentJob and currentJob.name == jobName)
+        MySQL.update.await('DELETE FROM ak47_multijob WHERE identifier = ? AND job = ?', { identifier, jobName })
+        if wasActive then
+            Lib47.SetJob(onlineSrc, Config.DefaultJob, Config.DefaultGrade)
+        end
+        return true
+    end
+    MySQL.update.await('DELETE FROM ak47_multijob WHERE identifier = ? AND job = ?', { identifier, jobName })
+    return true
+end)

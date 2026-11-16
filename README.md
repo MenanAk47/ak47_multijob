@@ -135,6 +135,9 @@ exports['ak47_multijob']:AddJob(source, 'mechanic', 2)
 
 -- Remove a specific job from a player's profile
 exports['ak47_multijob']:RemoveJob(source, 'mechanic')
+
+-- Remove a specific job from a offline player's profile
+exports['ak47_multijob']:RemoveJobOffline(source, 'mechanic')
 ```
 
 ### Client-Side Exports
