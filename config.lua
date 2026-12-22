@@ -5,7 +5,7 @@ Config.Locale = 'en'
 
 -- Maximum number of jobs a player can hold in their list
 -- When this limit is reached and a new job is acquired, the oldest added job is automatically evicted (FIFO)
-Config.MaxJobs = 4
+Config.MaxJobs = 3
 
 -- Should the unemployed job be exempted from consuming one of the MaxJobs slots?
 Config.IgnoreUnemployed = true
@@ -28,7 +28,7 @@ Config.AdminCommand = 'jobadmin'
 
 -- Admin permissions setup (Evaluated by Lib47.HasPermission)
 Admin = {}
-Admin.WithAce = false
+Admin.WithAce = true
 Admin.WithLicense = {
     ['license:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'] = true,
 }
